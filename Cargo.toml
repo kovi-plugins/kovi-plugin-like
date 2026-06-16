@@ -1,0 +1,21 @@
+[package]
+name = "kovi-plugin-like"
+version = "4.0.0"
+edition = "2024"
+keywords = ["kovi", "kovi-plugin"]
+description = "kovi 的点赞插件，可在config.json里配置。"
+license = "MPL-2.0"
+authors = ["ThriceCola <thricecola@hotmail.com>"]
+
+[features]
+default = ["milky"]
+onebot = ["kovi-onebot"]
+milky = ["kovi-milky"]
+
+[dependencies]
+kovi = ">=0.13.2"
+kovi-onebot = { version = ">=0.13", optional = true }
+kovi-milky = { version = ">=0.13", optional = true }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
