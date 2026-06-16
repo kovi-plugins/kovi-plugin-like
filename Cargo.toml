@@ -1,6 +1,6 @@
 [package]
 name = "kovi-plugin-like"
-version = "4.0.0"
+version = "4.0.1"
 edition = "2024"
 keywords = ["kovi", "kovi-plugin"]
 description = "kovi 的点赞插件，可在config.json里配置。"

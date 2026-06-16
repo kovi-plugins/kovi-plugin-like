@@ -154,8 +154,6 @@ async fn on_msg_send_like(
 
     #[cfg(feature = "milky")]
     let res = {
-        use kovi::bot::runtimebot::CanSendApi as _;
-
         bot.send_api_return(
             "send_profile_like",
             json!({
